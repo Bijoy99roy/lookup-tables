@@ -11,7 +11,7 @@ async function versionedTransaction() {
 
 
     let minRent = await connection.getMinimumBalanceForRentExemption(0);
-    let blockhash = await connection.getLatestBlockhash().then((res) => res.blockhash);;
+    let blockhash = await connection.getLatestBlockhash().then((res) => res.blockhash);
     console.log(blockhash)
 
     const instructions = [
